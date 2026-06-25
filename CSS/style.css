@@ -14,3 +14,14 @@ h1{
     background-color: pink;
     color: rebeccapurple;
 }
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+.container div{
+    width: 50%;
+    height: 40vh;
+    background-color: rebeccapurple;
+}
